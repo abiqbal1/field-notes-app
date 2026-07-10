@@ -169,7 +169,7 @@ function removeGridMarker(index: number) {
             <Field label="Project Name" name="projectName" type="text" value={formData.projectName} onChange={handleChange} />
             <Field label="Site / Location" name="siteLocation" type="text" value={formData.siteLocation} onChange={handleChange} />
             <Field label="Survey Date" name="surveyDate" type="date" value={formData.surveyDate} onChange={handleChange} />
-
+            <Field label="Weather" name="weather" type="text" value={formData.weather} onChange={handleChange}/> 
             <div>
               <label htmlFor="status" className="mb-2 block text-sm font-medium text-slate-700">
                 Status
